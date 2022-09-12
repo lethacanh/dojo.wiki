@@ -9,3 +9,4 @@ Our topic this week is data modeling
 **Our topic this week is architecture kata part 3**
 
 Having everyone onboard is very important. We almost miss the security characteristic!
+An interesting discussion about bounded contexts with teams relationship

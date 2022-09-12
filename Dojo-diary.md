@@ -1,7 +1,7 @@
 ## What is this about?
 Diary of every session, with retrospective
 
-## The diaries
+## The diary
 ### 2022/09/10
 Our topic this week is data modeling
 

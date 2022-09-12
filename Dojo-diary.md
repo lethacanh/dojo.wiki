@@ -1,0 +1,9 @@
+# What is this about?
+Diary of every session, with retrospective
+
+## 2022/09/10
+Our topic this week is data modeling
+
+
+## 2022/08/27
+Our topic this week is architecture kata part 3
